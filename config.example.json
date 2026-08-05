@@ -1,0 +1,19 @@
+{
+  "platform_target": "auto",
+  "gateway_url": "https://minigame-api.zonely.gen.tr",
+  "site_key": "site-alan-adiniz.com",
+  "minigame_id": 1,
+  "agent_id": "agent_panelden_gelen_deger",
+  "instance_id": "agent_panelden_gelen_deger",
+  "connection_key": "zca_panelden_gelen_baglanti_anahtari",
+  "label": "Ana Minigame Sunucusu",
+  "mode": "process",
+  "receive_state": false,
+  "auto_start": false,
+  "process": {
+    "command": "",
+    "args": [],
+    "cwd": ".",
+    "env": {}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "zonely-minigame-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zonely Minigame Server Windows/Linux bağlantı ajanı",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node agent.mjs",
+    "check": "node --check agent.mjs"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}
